@@ -3,7 +3,7 @@ name: Git Clone and Maven Build
 on:
   push:
     branches:
-      - main
+      - master
 
   pull_request:
     branches:
